@@ -24,7 +24,6 @@ Olá, mundo! 👋 Eu sou o **Vitor Antônio**, um desenvolvedor em constante evo
 ## 📊 Status do Jogador
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=vitorantoniohn&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br" alt="Estatísticas do GitHub" height="190">
   <br><br>
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=vitorantoniohn&theme=tokyonight&hide_border=true&bg_color=1a1b27&color=7aa2f7&line=7aa2f7&point=f7768e" alt="Gráfico de Commits">
 </div>
