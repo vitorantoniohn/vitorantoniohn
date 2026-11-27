@@ -1,38 +1,81 @@
-# 🎮 Pressione Start: Bem-vindo ao meu Perfil!
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d1a,50:3b1d70,100:5b21b6&height=200&section=header&text=VITOR%20NEGREIROS&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38" alt="Vitor Negreiros Banner" />
+</p>
 
-> "Transformando café em código e ideias em projetos reais."
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=480&lines=WELCOME+TO+MY+CODE+UNIVERSE" alt="Welcome to my code universe" />
+</p>
 
-Olá, mundo! 👋 Eu sou o **Vitor Antônio**, um desenvolvedor em constante evolução. Criei este espaço para documentar a minha jornada na programação, compartilhar meus acertos e construir um currículo vivo cheio de projetos criativos.
+---
 
-## 👾 Sobre o Player 1
+### 🤖 VITOR AI CORE
 
-* 🚀 Dando os primeiros passos no universo da tecnologia com muita curiosidade e foco.
-* 💻 Construindo uma base sólida de lógica e manipulação de dados com **Python**, **Java** e **SQL**.
-* 🎨 Me aventurando no Frontend para criar o visual dos projetos com **HTML**, **CSS** e **JavaScript**.
-* 🎯 Meu objetivo atual é dominar a lógica de programação e criar interfaces interativas.
-* 💡 Fato curioso: Já usei programação até para criar um site surpresa de pedido de desculpas!
+```text
+┌─────────────────────────────┐
+│      VITOR SYSTEM v2.0      │
+└─────────────────────────────┘
 
-## ⚔️ Inventário de Tecnologias
+Initializing system...
+████████████████████ 100%
 
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+✔ Aspiring Developer detected
+✔ IT Support experience enabled
+✔ Python & Database engine activated
+✔ Projects loaded
 
-## 📊 Status do Jogador
+STATUS: ONLINE ⚡
+```
 
-<div align="center">
-  <br><br>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vitorantoniohn&theme=tokyonight&hide_border=true&bg_color=1a1b27&color=7aa2f7&line=7aa2f7&point=f7768e" alt="Gráfico de Commits">
-</div>
+---
 
-## 🏆 Área de Conquistas
+### 👨‍💻 About Me
 
-*(Espaço reservado... Grandes conquistas estão sendo desbloqueadas!)*
+```python
+vitor = {
+    "name": "Vitor Negreiros",
+    "role": "IT Support Specialist & Aspiring Developer",
+    "location": "Brazil 🇧🇷",
+    "stack": {
+        "languages": [
+            "Python"
+        ],
+        "databases": [
+            "MySQL",
+            "PostgreSQL",
+            "SQLite"
+        ],
+        "fundamentals": [
+            "Programming Logic",
+            "Algorithms",
+            "Problem Solving"
+        ]
+    },
+    "tools": [
+        "Git",
+        "GitHub",
+        "VS Code",
+        "Jupyter Notebook",
+        "Linux",
+        "Windows"
+    ],
+    "passion": "Turning IT experience into clean code & data solutions 🚀"
+}
+```
 
-## 📬 Caixa de Mensagens
+---
 
-* **LinkedIn:** [(https://www.linkedin.com/in/vitorantoniohn/)]
-* **E-mail:** [vitorantonio2005@gmail.com]
+### ⚡ Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,mysql,postgres,sqlite,git,github,vscode,linux,windows&perline=5" alt="Tech Stack" />
+</p>
+
+---
+
+### 🚀 Featured Projects
+
+| 🚀 Project | 💡 Description |
+| :--- | :--- |
+| 📓 [Lógica de Programação](https://github.com/vitorantoniohn/logica_programacao) | Programming logic exercises & Python Jupyter Notebooks |
+| 🗄️ [Database Studies](https://github.com/vitorantoniohn) | SQL queries & relational database modeling *(coming soon)* |
+| 🐍 [Python Automation](https://github.com/vitorantoniohn) | Scripts & IT Support utilities *(coming soon)* |
